@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f14;
+    color: #ffffff;
+}
+
+.container {
+    width: 1100px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+/*HEADER*/
+
+.header {
+    background: #111;
+    border-bottom: 1px solid #222;
+}
+
+.header__container {
+    width: 1100px;
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 20px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.header__nav {
+    display: flex;
+    gap: 25px;
+}
+
+.header__link {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.header__link:hover {
+    color: #ff3b3b;
+}
+
+/*HERO*/
+
+.hero {
+    position: relative;
+    height: 70vh;
+    overflow: hidden;
+}
+
+.hero__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(40%);
+}
+
+.hero__content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.hero__title {
+    margin: 0;
+    font-size: 64px;
+}
+
+.hero__subtitle {
+    margin-top: 15px;
+    font-size: 22px;
+    color: #cccccc;
+}
+
+/* TITLES*/
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* ABOUT*/
+
+.about {
+    padding: 80px 0;
+}
+
+.about__text {
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* GAMES*/
+
+.games {
+    padding: 80px 0;
+}
+
+.games__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/* карточка игр */
+
+.game-card {
+    background: #1b1b24;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+}
+
+.games__description {
+    margin-bottom: 40px;
+}
+
+.games__text {
+    color: #cccccc;
+    line-height: 1.8;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.games__text:last-child {
+    margin-bottom: 0;
+}
+
+/* картинк*/
+
+.game-card__image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+/* название*/
+
+.game-card__title {
+    padding: 25px 25px 10px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* жанр */
+
+.game-card__genre {
+    padding: 0 25px 25px;
+    color: #aaaaaa;
+    font-size: 18px;
+}
+
+/*PAGE TITLE*/
+
+.page-title {
+    padding: 80px 0;
+    background: #151520;
+    text-align: center;
+}
+
+.page-title__text {
+    margin: 0;
+    font-size: 48px;
+}
+
+/*ABOUT PAGE*/
+
+.about-page {
+    padding: 80px 0;
+}
+
+.about-page__text {
+    margin-bottom: 40px;
+    color: #cccccc;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/*CONTACTS*/
+
+.contacts {
+    padding: 80px 0;
+}
+
+.contacts__text {
+    color: #cccccc;
+    font-size: 20px;
+}
+
+/*FOOTER*/
+
+.footer {
+    margin-top: 50px;
+    padding: 30px;
+
+    background: #111;
+    border-top: 1px solid #222;
+
+    text-align: center;
+    color: #777777;
+}
+
+/*RESPONSIVE*/
+
+@media (max-width: 768px) {
+
+    .hero__title {
+        font-size: 42px;
+    }
+
+    .hero__subtitle {
+        font-size: 18px;
+    }
+
+    .game-card__image {
+        height: 280px;
+    }
+
+    .game-card__title {
+        font-size: 24px;
+    }
+
+    .header__container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header__nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
